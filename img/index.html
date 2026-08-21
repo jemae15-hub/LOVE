@@ -1,379 +1,409 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
 
-<title>LOVE❤️</title>
-<link rel="stylesheet" href="styles.css">
-<style>
-</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JE & MAE </title>
+
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-<!-- HEART BACKGROUND -->
+<!-- =========================
+     FLOATING HEARTS
+========================= -->
 
 <div class="hearts">
-
-    <div class="heart">♡</div>
     <div class="heart">♡</div>
     <div class="heart">♥</div>
     <div class="heart">♡</div>
     <div class="heart">♥</div>
     <div class="heart">♡</div>
-
+    <div class="heart">♥</div>
 </div>
 
 
-<!-- TOP -->
+<!-- =========================
+     TOP TITLE
+========================= -->
 
-<div class="top-title">
-    JE&MAE
-</div>
+<header class="top-title">
+    JE & MAE
+</header>
 
 
-<!-- APP -->
+<!-- =========================
+     MAIN APP
+========================= -->
 
 <main class="app">
 
 
-    <!-- =====================
-         HOME SCREEN
-    ====================== -->
+<!-- =========================
+     HOME
+========================= -->
 
-    <section id="home" class="screen active">
+<section id="home" class="screen active">
 
-        <h1 class="main-title">
-            HAPPY ANNIVERSARY
-        </h1>
+    <h1 class="main-title">
+        4YRS AND 5MONTHS OF LOVE
+    </h1>
+
+    <h2 class="couple-name">
+        2022-2026
+    </h2>
 
 
-        <div class="timer">
+    <!-- TIMER -->
 
-            <div class="time-box">
-                <span id="years" class="time-number">4</span>
-                <span class="time-label">YEAR</span>
-            </div>
+    <div class="timer">
 
-            <div class="time-box">
-                <span id="months" class="time-number">56</span>
-                <span class="time-label">Months</span>
-            </div>
+        <div class="time-box">
+            <span id="years" class="time-number">0</span>
+            <span class="time-label">YEARS</span>
+        </div>
 
-            <div class="time-box">
-                <span id="days" class="time-number">7</span>
-                <span class="time-label">Days</span>
-            </div>
+        <div class="time-box">
+            <span id="months" class="time-number">0</span>
+            <span class="time-label">MONTHS</span>
+        </div>
 
-            <div class="time-box">
-                <span id="hours" class="time-number">13</span>
-                <span class="time-label">Hours</span>
-            </div>
+        <div class="time-box">
+            <span id="days" class="time-number">0</span>
+            <span class="time-label">DAYS</span>
+        </div>
 
-            <div class="time-box">
-                <span id="minutes" class="time-number">17</span>
-                <span class="time-label">Min</span>
-            </div>
+        <div class="time-box">
+            <span id="hours" class="time-number">0</span>
+            <span class="time-label">HOURS</span>
+        </div>
 
-            <div class="time-box">
-                <span id="seconds" class="time-number">29</span>
-                <span class="time-label">sec</span>
-            </div>
+        <div class="time-box">
+            <span id="minutes" class="time-number">0</span>
+            <span class="time-label">MIN</span>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds" class="time-number">0</span>
+            <span class="time-label">SEC</span>
+        </div>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <div class="buttons">
+
+        <button onclick="showScreen('memories')">
+            🫶
+        </button>
+
+        <button onclick="showScreen('letter')">
+             💌
+        </button>
+
+        <button onclick="showScreen('photos')">
+             📷
+        </button>
+
+        <button onclick="showScreen('audio')">
+             🎶
+        </button>
+
+        <button onclick="showScreen('videos')">
+             🎬
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     MEMORIES
+========================= -->
+
+<section id="memories" class="screen">
+
+    <h1 class="page-title">
+        OUR MEMORIES 
+    </h1>
+
+    <div class="memory-scene">
+
+        <div class="memory-card left">
+            <img src="img/1787311709297.jpg" alt="Memory 1">
+        </div>
+
+        <div class="memory-card center">
+            <img src="img/1787311711766.jpg" alt="Memory 2">
+        </div>
+
+        <div class="memory-card right">
+            <img src="img/1787311715002.jpg" alt="Memory 3">
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="showScreen('home')">
+            🏠 HOME
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     LOVE LETTER
+========================= -->
+
+<section id="letter" class="screen">
+
+    <h1 class="page-title">
+        My Forever 
+    </h1>
+
+    <div class="letter-container">
+
+        <div class="letter">
+
+            <h2>
+               09-15-2026
+            </h2>
+
+            <p>
+                “Thank you for staying with me through every smile, argument, struggle, and beautiful moment. I love you more every day.”
+            </p>
+
+            <p>
+                “4 years, 5 months, and 6 days with you, and I would still choose you every single time.”
+            </p>
+
+            <p>
+                “No matter how many days pass, I will never get tired of loving you.” 💕
+            </p>
+
+            <p>
+                “I loved you yesterday, I love you today, and I’ll keep loving you for every tomorrow we have.”
+            </p>
+
+            <p class="signature">
+                02-15-2022
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="showScreen('home')">
+             HOME
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PHOTOS
+========================= -->
+
+<section id="photos" class="screen">
+
+    <h1 class="page-title">
+        OUR PHOTOS 
+    </h1>
+
+    <div class="media-grid">
+
+        <div class="media-card">
+            <img src="img/photo1.jpg" alt="Photo 1">
+            <h3>Forever</h3>
+        </div>
+
+        <div class="media-card">
+            <img src="img/photo2.jpg" alt="Photo 2">
+            <h3>Unbreakable</h3>
+        </div>
+
+        <div class="media-card">
+            <img src="img/photo3.jpg" alt="Photo 3">
+            <h3>Endless</h3>
+        </div>
+
+        <div class="media-card">
+            <img src="img/photo4.jpg" alt="Photo 4">
+            <h3>❤️</h3>
+        </div>
+
+        <div class="media-card">
+            <img src="img/photo5.jpg" alt="Photo 5">
+            <h3>❤️</h3>
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="showScreen('home')">
+            🏠 HOME
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     AUDIO
+========================= -->
+
+<section id="audio" class="screen">
+
+    <h1 class="page-title">
+        🎵
+    </h1>
+
+    <div class="media-grid">
+
+        <div class="media-card">
+            <h3>🎶</h3>
+            <audio controls>
+                <source src="img/v1.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="media-card">
+            <h3>🎶</h3>
+            <audio controls>
+                <source src="img/video3.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="media-card">
+            <h3>🎶</h3>
+            <audio controls>
+                <source src="img/video5.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="media-card">
+            <h3>🎶</h3>
+            <audio controls>
+                <source src="img/m4.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="media-card">
+            <h3>🎶</h3>
+            <audio controls>
+                <source src="img/m5.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="showScreen('home')">
+            🏠 HOME
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     VIDEOS
+========================= -->
+
+<section id="videos" class="screen">
+
+    <h1 class="page-title">
+        MEMORIES
+    </h1>
+
+    <div class="video-grid">
+
+        <div class="video-card">
+
+            <video controls>
+                <source src="img/v01.mp4" type="video/mp4">
+            </video>
 
         </div>
 
 
-        <div class="buttons">
+        <div class="video-card">
 
-            <button onclick="showScreen('memories')">
-                LOVE
-            </button>
+            <h3>  </h3>
 
-            <button onclick="showScreen('letter')">
-    💌
-            </button>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- =====================
-         MEMORIES SCREEN
-    ====================== -->
-
-    <section id="memories" class="screen">
-
-        <h1 class="page-title">
-            JE&MAE
-        </h1>
-
-
-        <div class="memory-scene">
-
-            <!-- LEFT IMAGE -->
-
-            <div class="memory-card left">
-
-                <div class="memory-placeholder">
-                    ❤️
-                </div>
-
-            </div>
-
-
-            <!-- CENTER IMAGE -->
-
-            <div class="memory-card center">
-
-                <div class="memory-placeholder">
-                    🥰
-                </div>
-
-            </div>
-
-
-            <!-- RIGHT IMAGE -->
-
-            <div class="memory-card right">
-
-                <div class="memory-placeholder">
-                    💕
-                </div>
-
-            </div>
+            <video controls>
+                <source src="img/v2.mp4" type="video/mp4">
+            </video>
 
         </div>
 
 
-        <div class="buttons">
+        <div class="video-card">
 
-            <button onclick="showScreen('home')">
-                Love
-            </button>
+            <h3>  </h3>
 
-        </div>
-
-    </section>
-
-
-
-    <!-- =====================
-         LETTER SCREEN
-    ====================== -->
-
-    <section id="letter" class="screen">
-
-        <h1 class="page-title">
-            JEMAE❤️
-        </h1>
-
-
-        <div class="letter-container">
-
-            <div class="letter">
-
-                <h2>
-                    MAE❤️
-                </h2>
-
-                <p>
-                    Iloveyouuuu so much forever asawa ko
-                </p>
-
-                <p>
-                    Ikaw lang pipiliiin araw araw
-                </p>
-
-                <p>
-                  HAPPY ANNIVERSARY ASAWA KO
-                </p>
-
-                <p class="signature">
-                    02-15-2022
-                    </p>
-
-            </div>
+            <video controls>
+                <source src="img/.mp4" type="video/mp4">
+            </video>
 
         </div>
 
 
-        <div class="buttons">
+        <div class="video-card">
 
-            <button onclick="showScreen('home')">
-                Back
-            </button>
+            <h3>❤️</h3>
+
+            <video controls>
+                <source src="img/v4.mp4" type="video/mp4">
+            </video>
 
         </div>
 
-    </section>
+
+        <div class="video-card">
+
+            <h3>❤️</h3>
+
+            <video controls>
+                <source src="img/v5.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="showScreen('home')">
+            🏠 HOME
+        </button>
+
+    </div>
+
+</section>
 
 
 </main>
 
 
-<script>
-    /* =========================
-   SCREEN NAVIGATION
-========================= */
-
-function showScreen(screenName) {
-
-    const screens =
-        document.querySelectorAll(".screen");
-
-    screens.forEach(function(screen) {
-
-        screen.classList.remove("active");
-
-    });
-
-
-    const selected =
-        document.getElementById(screenName);
-
-    if (selected) {
-
-        selected.classList.add("active");
-
-    }
-
-}
-
-
-/* =========================
-   COUNTDOWN
-========================= */
-
-/*
-   PALITAN MO ITO NG
-   DATE NA GUSTO MO.
-
-   Example:
-   OCT 15, 2026
-
-   = 2026-09-15
-*/
-
-const startDate =
-    new Date("2022-01-15T00:00:00");
-
-
-function updateTimer() {
-
-    const now = new Date();
-
-    let difference =
-        now - startDate;
-
-
-    if (difference < 0) {
-
-        difference = 0;
-
-    }
-
-
-    const totalSeconds =
-        Math.floor(difference / 1000);
-
-
-    const seconds =
-        totalSeconds % 60;
-
-
-    const totalMinutes =
-        Math.floor(totalSeconds / 60);
-
-
-    const minutes =
-        totalMinutes % 60;
-
-
-    const totalHours =
-        Math.floor(totalMinutes / 60);
-
-
-    const hours =
-        totalHours % 24;
-
-
-    const totalDays =
-        Math.floor(totalHours / 24);
-
-
-    const years =
-        Math.floor(totalDays / 365);
-
-
-    const daysAfterYears =
-        totalDays % 365;
-
-
-    const months =
-        Math.floor(daysAfterYears / 4);
-
-
-    const days =
-        daysAfterYears % 30;
-
-
-    document.getElementById("years")
-        .textContent = years;
-
-    document.getElementById("months")
-        .textContent = months;
-
-    document.getElementById("days")
-        .textContent = days;
-
-    document.getElementById("hours")
-        .textContent = hours;
-
-    document.getElementById("minutes")
-        .textContent = minutes;
-
-    document.getElementById("seconds")
-        .textContent = seconds;
-
-}
-
-
-/* Update every second */
-
-updateTimer();
-
-setInterval(updateTimer, 1000);
-
-
-/* =========================
-   MEMORY CARD ANIMATION
-========================= */
-
-const cards =
-    document.querySelectorAll(".memory-card");
-
-
-cards.forEach(function(card, index) {
-
-    card.addEventListener("click", function() {
-
-        cards.forEach(function(other) {
-
-            other.style.zIndex = "1";
-
-        });
-
-        card.style.zIndex = "20";
-
-    });
-
-});
-
-
-</script>
+<script src="script.js"></script>
 
 </body>
 </html>
