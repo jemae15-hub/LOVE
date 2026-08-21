@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JE & MAE </title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- =========================
+     FLOATING HEARTS
+========================= -->
+
+<div class="hearts">
+    <div class="heart">♡</div>
+    <div class="heart">♥</div>
+    <div class="heart">♡</div>
+    <div class="heart">♥</div>
+    <div class="heart">♡</div>
+    <div class="heart">♥</div>
+</div>
+
+
+<!-- =========================
+     TOP TITLE
+========================= -->
+
+<header class="top-title">
+    JE & MAE
+</header>
+
+
+<!-- =========================
+     MAIN APP
+========================= -->
+
+<main class="app">
+
+
+<!-- =========================
+     HOME
+========================= -->
+
+<section id="home" class="screen active">
+
+    <h1 class="main-title">
+        4YRS AND 5MONTHS OF LOVE
+    </h1>
+
+    <h2 class="couple-name">
+        2022-2026
+    </h2>
+
+
+    <!-- TIMER -->
+
+    <div class="timer">
+
+        <div class="time-box">
+            <span id="years" class="time-number">0</span>
+            <span class="time-label">YEARS</span>
+        </div>
+
+        <div class="time-box">
+            <span id="months" class="time-number">0</span>
+            <span class="time-label">MONTHS</span>
+        </div>
+
+        <div class="time-box">
+            <span id="days" class="time-number">0</span>
+            <span class="time-label">DAYS</span>
+        </div>
+
+        <div class="time-box">
+            <span id="hours" class="time-number">0</span>
+            <span class="time-label">HOURS</span>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes" class="time-number">0</span>
+            <span class="time-label">MIN</span>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds" class="time-number">0</span>
+            <span class="time-label">SEC</span>
+        </div>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <div class="buttons">
+
+        <button onclick="showScreen('memories')">
+            🫶
+        </button>
+
+        <button onclick="showScreen('letter')">
+             💌
+        </button>
+
+        <button onclick="showScreen('photos')">
+             📷
+        </button>
+
+        <button onclick="showScreen('audio')">
+             🎶
+        </button>
+
+        <button onclick="showScreen('videos')">
+             🎬
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     MEMORIES
+========================= -->
+
+<section id="memories" class="screen">
+
+    <h1 class="page-title">
+        OUR MEMORIES 
+    </h1>
+
+    <div class="memory-scene">
+
+        <div class="memory-card left">
+            <img src="img/1787311709297.jpg" alt="Memory 1">
+        </div>
+
+        <div class="memory-card center">
+            <img src="img/1787311711766.jpg" alt="Memory 2">
+        </div>
+
+        <div class="memory-card right">
+            <img src="img/1787311715002.jpg" alt="Memory 3">
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="showScreen('home')">
+            🏠 HOME
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     LOVE LETTER
+========================= -->
+
+<section id="letter" class="screen">
+
+    <h1 class="page-title">
+        My Forever 
+    </h1>
+
+    <div class="letter-container">
+
+        <div class="letter">
+
+            <h2>
+               09-15-2026
+            </h2>
+
+            <p>
+                “Thank you for staying with me through every smile, argument, struggle, and beautiful moment. I love you more every day.”
+            </p>
+
+            <p>
+                “4 years, 5 months, and 6 days with you, and I would still choose you every single time.”
+            </p>
+
+            <p>
+                “No matter how many days pass, I will never get tired of loving you.” 💕
+            </p>
+
+            <p>
+                “I loved you yesterday, I love you today, and I’ll keep loving you for every tomorrow we have.”
+            </p>
+
+            <p class="signature">
+                02-15-2022
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="showScreen('home')">
+             HOME
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PHOTOS
+========================= -->
+
+<section id="photos" class="screen">
+
+    <h1 class="page-title">
+        OUR PHOTOS 
+    </h1>
+
+    <div class="media-grid">
+
+        <div class="media-card">
+            <img src="img/photo1.jpg" alt="Photo 1">
+            <h3>Forever</h3>
+        </div>
+
+        <div class="media-card">
+            <img src="img/photo2.jpg" alt="Photo 2">
+            <h3>Unbreakable</h3>
+        </div>
+
+        <div class="media-card">
+            <img src="img/photo3.jpg" alt="Photo 3">
+            <h3>Endless</h3>
+        </div>
+
+        <div class="media-card">
+            <img src="img/photo4.jpg" alt="Photo 4">
+            <h3>❤️</h3>
+        </div>
+
+        <div class="media-card">
+            <img src="img/photo5.jpg" alt="Photo 5">
+            <h3>❤️</h3>
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="showScreen('home')">
+            🏠 HOME
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     AUDIO
+========================= -->
+
+<section id="audio" class="screen">
+
+    <h1 class="page-title">
+        🎵
+    </h1>
+
+    <div class="media-grid">
+
+        <div class="media-card">
+            <h3>🎶</h3>
+            <audio controls>
+                <source src="img/v1.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="media-card">
+            <h3>🎶</h3>
+            <audio controls>
+                <source src="img/video3.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="media-card">
+            <h3>🎶</h3>
+            <audio controls>
+                <source src="img/video5.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="media-card">
+            <h3>🎶</h3>
+            <audio controls>
+                <source src="img/m4.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="media-card">
+            <h3>🎶</h3>
+            <audio controls>
+                <source src="img/m5.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="showScreen('home')">
+            🏠 HOME
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     VIDEOS
+========================= -->
+
+<section id="videos" class="screen">
+
+    <h1 class="page-title">
+        MEMORIES
+    </h1>
+
+    <div class="video-grid">
+
+        <div class="video-card">
+
+            <video controls>
+                <source src="img/v01.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+
+        <div class="video-card">
+
+            <h3>  </h3>
+
+            <video controls>
+                <source src="img/v2.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+
+        <div class="video-card">
+
+            <h3>  </h3>
+
+            <video controls>
+                <source src="img/.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+
+        <div class="video-card">
+
+            <h3>❤️</h3>
+
+            <video controls>
+                <source src="img/v4.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+
+        <div class="video-card">
+
+            <h3>❤️</h3>
+
+            <video controls>
+                <source src="img/v5.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="showScreen('home')">
+            🏠 HOME
+        </button>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
